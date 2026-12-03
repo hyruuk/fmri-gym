@@ -70,6 +70,8 @@ The procedures are skills, one Markdown file each, which coding agents load (Cla
 | [`pull-request`](https://github.com/hyruuk/neuroimagym/blob/main/.claude/skills/pull-request/SKILL.md) | from a branch to a merged pull request |
 | [`controls-images`](https://github.com/hyruuk/neuroimagym/blob/main/.claude/skills/controls-images/SKILL.md) | draw a game's controls image, and keep it in step with its curriculum |
 | [`troubleshooting`](https://github.com/hyruuk/neuroimagym/blob/main/.claude/skills/troubleshooting/SKILL.md) | each error that stops a run, and its fix |
+| [`session-preflight`](https://github.com/hyruuk/neuroimagym/blob/main/.claude/skills/session-preflight/SKILL.md) | check a session script's runs before the participant arrives |
+| [`live-debugging`](https://github.com/hyruuk/neuroimagym/blob/main/.claude/skills/live-debugging/SKILL.md) | a run that stopped or misbehaved during a session: what happened, and how to go on |
 
 Claude Code reads `AGENTS.md` through `CLAUDE.md`; personal instructions go in `CLAUDE.local.md`, which git ignores.
 
